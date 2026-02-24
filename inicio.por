@@ -3,7 +3,7 @@ programa
 	
 	funcao inicio()
 	{
-		escreva("Olá Mundo")
+		escreva("agora estou alterando o projeto apartir do  remoto")
 	}
 }
 /* $$$ Portugol Studio $$$ 
